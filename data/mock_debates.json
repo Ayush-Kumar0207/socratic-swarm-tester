@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "notes": "Pre-written sequential payloads used by bots. No LLM calls.",
+  "debates": [
+    {
+      "id": "online-vs-offline-education",
+      "topic": "Online education is better than offline education",
+      "criticMessages": [
+        "Online classes reduce real peer interaction and weaken communication confidence.",
+        "Many learners struggle with motivation when no physical classroom routine exists.",
+        "Digital fatigue lowers attention span and harms deep understanding over time.",
+        "Practical labs and hands-on subjects are difficult to replicate fully online.",
+        "Unequal internet access makes online-first education unfair for many students."
+      ],
+      "defenderMessages": [
+        "Online education offers flexible schedules that help working students stay enrolled.",
+        "Recorded lectures allow revision at any pace, improving concept retention.",
+        "High-quality global instructors become accessible regardless of geography.",
+        "Digital tools provide instant quizzes and analytics that personalize learning.",
+        "Blended online systems can reduce cost while expanding educational reach."
+      ]
+    },
+    {
+      "id": "veg-vs-nonveg",
+      "topic": "Vegetarian diet is better than non-vegetarian diet",
+      "criticMessages": [
+        "Strict vegetarian diets may miss key nutrients without careful planning.",
+        "Protein quality and bioavailability can be lower in some plant-only patterns.",
+        "Food diversity constraints make long-term adherence harder for many people.",
+        "Cultural and regional diets often rely on animal products for affordability.",
+        "One universal diet rule ignores individual health and metabolic differences."
+      ],
+      "defenderMessages": [
+        "Plant-forward diets are associated with lower cardiovascular risk.",
+        "Vegetarian eating can reduce environmental impact and land use.",
+        "Modern nutrition planning easily covers protein and micronutrient needs.",
+        "High-fiber diets improve gut health and long-term metabolic outcomes.",
+        "A balanced vegetarian pattern can be both ethical and performance-friendly."
+      ]
+    },
+    {
+      "id": "ai-jobs",
+      "topic": "AI will create more jobs than it destroys",
+      "criticMessages": [
+        "Automation can displace routine workers faster than retraining programs adapt.",
+        "New AI roles often require advanced skills unavailable to vulnerable groups.",
+        "Transition costs can increase inequality during the labor market reshuffle.",
+        "Small businesses may adopt AI to cut headcount rather than expand teams.",
+        "Historical job creation patterns may not map cleanly to this AI wave."
+      ],
+      "defenderMessages": [
+        "AI creates demand for new roles in oversight, safety, and model operations.",
+        "Productivity gains can unlock new products and markets that need human labor.",
+        "Human-AI collaboration increases output in design, sales, and support sectors.",
+        "Upskilling ecosystems are expanding through low-cost online technical education.",
+        "Economic history shows technology shifts often create higher-value occupations."
+      ]
+    },
+    {
+      "id": "remote-work",
+      "topic": "Remote work is better than office work",
+      "criticMessages": [
+        "Remote setups can blur work-life boundaries and increase burnout risk.",
+        "Team cohesion and spontaneous mentoring often weaken in fully remote teams.",
+        "Home environments vary widely, causing productivity gaps across employees.",
+        "Security and compliance risks increase when operations are highly distributed.",
+        "Career growth may slow when visibility and informal networking decline."
+      ],
+      "defenderMessages": [
+        "Remote work removes commute stress and improves time efficiency.",
+        "Distributed hiring unlocks talent pools beyond local geography.",
+        "Async collaboration can improve documentation quality and decision clarity.",
+        "Employees gain flexibility that improves retention and job satisfaction.",
+        "Hybrid and remote models can cut overhead while maintaining performance."
+      ]
+    }
+  ]
+}
+
